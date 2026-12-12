@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: WowAltCrafter
+## Notes: Snapshots your alts' gear and lists what your crafters can make for them. /wac
+## Version: 0.1.0
+## SavedVariables: WowAltCrafterDB
+
+Data.lua
+Db.lua
+Identity.lua
+RecipeData.lua
+MerchantFavorData.lua
+Stats.lua
+Evaluator.lua
+Learnable.lua
+Shopping.lua
+Core.lua
+Items.lua
+Snapshot.lua
+Recipes.lua
+Trainer.lua
+Panel.lua
+Probe.lua

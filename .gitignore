@@ -1,0 +1,16 @@
+# Editor and OS clutter
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Recipe builder download cache (DB2 exports, Wowhead XML)
+tools/.cache/
+# Python
+__pycache__/
+.venv/
+.ruff_cache/
+
+# Local planning notes (not published)
+.claude/

@@ -1,0 +1,249 @@
+# Merchant's Favor recipes sold at the Azeroth Commerce Authority camps (Three Corners, Redridge;
+# the Horde camp sells the same list). Hand-maintained research data: tools/build_merchant_favor.py
+# turns it into WowAltCrafter/MerchantFavorData.lua. Update when prices change.
+# Checked 2026-12-10 against https://timesaver.gg/tools/wow-forever/merchants-favor/<profession>
+# (Favor, reputation, skill) and https://gitm.gg/guides/wow-forever-merchants-favor-recipes/
+# (vendor screenshots, Favor only; matched every price). The 2026-12-08 hotfix cut these recipes'
+# crafting materials; no source shows a change to their Favor price.
+# reputation: empty = none, else Azeroth Commerce Authority standing. name = the crafted item.
+profession,name,favor,reputation,skill
+Tailoring,Flame Boots,30,,60
+Tailoring,Pearly Boots,30,,60
+Tailoring,Pristine Boots,30,,60
+Tailoring,Shadow Boots,30,,60
+Tailoring,Shining Boots,30,,60
+Tailoring,Silky Boots,30,,60
+Tailoring,Flame Gloves,30,,75
+Tailoring,Pearly Gloves,30,,75
+Tailoring,Pristine Gloves,30,,75
+Tailoring,Shadow Gloves,30,,75
+Tailoring,Shining Gloves,30,,75
+Tailoring,Silky Gloves,30,,75
+Tailoring,Flame Sash,30,,85
+Tailoring,Pearly Sash,30,,85
+Tailoring,Pristine Sash,30,,85
+Tailoring,Shadow Sash,30,,85
+Tailoring,Shining Sash,30,,85
+Tailoring,Silky Sash,30,,85
+Tailoring,Flame Circlet,30,,100
+Tailoring,Pearly Circlet,30,,100
+Tailoring,Pristine Circlet,30,,100
+Tailoring,Shadow Circlet,30,,100
+Tailoring,Shining Circlet,30,,100
+Tailoring,Silky Circlet,30,,100
+Tailoring,Flame Gown,30,,110
+Tailoring,Pearly Gown,30,,110
+Tailoring,Pristine Gown,30,,110
+Tailoring,Shadow Gown,30,,110
+Tailoring,Shining Gown,30,,110
+Tailoring,Silky Gown,30,,110
+Tailoring,Flame Leggings,30,,125
+Tailoring,Pearly Leggings,30,,125
+Tailoring,Pristine Leggings,30,,125
+Tailoring,Shadow Leggings,30,,125
+Tailoring,Shining Leggings,30,,125
+Tailoring,Silky Leggings,30,,125
+Tailoring,Black Handwraps,60,Friendly,165
+Tailoring,Fiery Handwraps,60,Friendly,165
+Tailoring,Frothing Handwraps,60,Friendly,165
+Tailoring,Golden Handwraps,60,Friendly,165
+Tailoring,Radiant Handwraps,60,Friendly,165
+Tailoring,Mageweave Reagent Bag,60,Friendly,190
+Tailoring,Netherflame Shoulders,60,Friendly,195
+Tailoring,Netherfroth Shoulders,60,Friendly,195
+Tailoring,Nethergeld Shoulders,60,Friendly,195
+Tailoring,Netherlight Shoulders,60,Friendly,195
+Tailoring,Netherpearl Shoulders,60,Friendly,195
+Tailoring,Nethershine Shoulders,60,Friendly,195
+Tailoring,Netherflame Cuffs,60,Friendly,205
+Tailoring,Netherfroth Cuffs,60,Friendly,205
+Tailoring,Nethergeld Cuffs,60,Friendly,205
+Tailoring,Netherlight Cuffs,60,Friendly,205
+Tailoring,Netherpearl Cuffs,60,Friendly,205
+Tailoring,Nethershine Cuffs,60,Friendly,205
+Tailoring,Black Waistcord,60,Friendly,215
+Tailoring,Fiery Waistcord,60,Friendly,215
+Tailoring,Frothing Waistcord,60,Friendly,215
+Tailoring,Gilded Waistcord,60,Friendly,215
+Tailoring,Golden Waistcord,60,Friendly,215
+Tailoring,Radiant Waistcord,60,Friendly,215
+Tailoring,Runecloth Reagent Bag,60,Friendly,215
+Tailoring,Black Sandals,90,Honored,235
+Tailoring,Fiery Sandals,90,Honored,235
+Tailoring,Frothing Sandals,90,Honored,235
+Tailoring,Gilded Sandals,90,Honored,235
+Tailoring,Golden Sandals,90,Honored,235
+Tailoring,Radiant Sandals,90,Honored,235
+Leatherworking,Brawler's Leather Belt,30,,60
+Leatherworking,Defender's Leather Belt,30,,60
+Leatherworking,Stormrider's Leather Belt,30,,60
+Leatherworking,Totemic Leather Belt,30,,60
+Leatherworking,Trapper's Leather Belt,30,,60
+Leatherworking,Wisdom's Leather Belt,30,,60
+Leatherworking,Brawler's Leather Gloves,30,,75
+Leatherworking,Defender's Leather Gloves,30,,75
+Leatherworking,Stormrider's Leather Gloves,30,,75
+Leatherworking,Totemic Leather Gloves,30,,75
+Leatherworking,Trapper's Leather Gloves,30,,75
+Leatherworking,Wisdom's Leather Gloves,30,,75
+Leatherworking,Brawler's Leather Boots,30,,85
+Leatherworking,Defender's Leather Boots,30,,85
+Leatherworking,Stormrider's Leather Boots,30,,85
+Leatherworking,Totemic Leather Boots,30,,85
+Leatherworking,Trapper's Leather Boots,30,,85
+Leatherworking,Wisdom's Leather Boots,30,,85
+Leatherworking,Brawler's Leather Hood,30,,100
+Leatherworking,Defender's Leather Hood,30,,100
+Leatherworking,Stormrider's Leather Hood,30,,100
+Leatherworking,Totemic Leather Hood,30,,100
+Leatherworking,Trapper's Leather Hood,30,,100
+Leatherworking,Wisdom's Leather Hood,30,,100
+Leatherworking,Brawler's Leather Tunic,30,,110
+Leatherworking,Defender's Leather Tunic,30,,110
+Leatherworking,Stormrider's Leather Tunic,30,,110
+Leatherworking,Totemic Leather Tunic,30,,110
+Leatherworking,Trapper's Leather Tunic,30,,110
+Leatherworking,Wisdom's Leather Tunic,30,,110
+Leatherworking,Brawler's Leather Legguards,30,,125
+Leatherworking,Defender's Leather Kilt,30,,125
+Leatherworking,Stormrider's Leather Kilt,30,,125
+Leatherworking,Totemic Leather Leggings,30,,125
+Leatherworking,Trapper's Leather Legguards,30,,125
+Leatherworking,Wisdom's Leather Leggings,30,,125
+Leatherworking,Mender's Leather Gloves,60,Friendly,175
+Leatherworking,Prowler's Leather Gloves,60,Friendly,175
+Leatherworking,Skirmisher's Leather Gloves,60,Friendly,175
+Leatherworking,Skulker's Leather Gloves,60,Friendly,175
+Leatherworking,Skycaller's Leather Gloves,60,Friendly,175
+Leatherworking,Stalker's Leather Gloves,60,Friendly,175
+Leatherworking,Warden's Leather Gloves,60,Friendly,175
+Leatherworking,Forceful Thick Armor Kit,60,Friendly,185
+Leatherworking,Mender's Leather Shoulders,60,Friendly,210
+Leatherworking,Mender's Mail Shoulders,60,Friendly,210
+Leatherworking,Prowler's Leather Shoulders,60,Friendly,210
+Leatherworking,Skirmisher's Mail Shoulders,60,Friendly,210
+Leatherworking,Skulker's Leather Shoulder,60,Friendly,210
+Leatherworking,Skycaller's Leather Shoulders,60,Friendly,210
+Leatherworking,Skycaller's Mail Shoulders,60,Friendly,210
+Leatherworking,Stalker's Mail Shoulders,60,Friendly,210
+Leatherworking,Warden's Leather Shoulders,60,Friendly,210
+Leatherworking,Mender's Leather Bracers,90,Honored,225
+Leatherworking,Mender's Mail Bracers,90,Honored,225
+Leatherworking,Prowler's Leather Bracers,90,Honored,225
+Leatherworking,Skirmisher's Mail Bracers,90,Honored,225
+Leatherworking,Skulker's Leather Bracers,90,Honored,225
+Leatherworking,Skycaller's Leather Bracers,90,Honored,225
+Leatherworking,Skycaller's Mail Bracers,90,Honored,225
+Leatherworking,Stalker's Mail Bracers,90,Honored,225
+Leatherworking,Warden's Leather Bracers,90,Honored,225
+Leatherworking,Mender's Leather Boots,90,Honored,235
+Leatherworking,Mender's Mail Sabatons,90,Honored,235
+Leatherworking,Mystic Rugged Armor Kit,90,Honored,235
+Leatherworking,Prowler's Leather Boots,90,Honored,235
+Leatherworking,Skirmisher's Mail Sabatons,90,Honored,235
+Leatherworking,Skulker's Leather Boots,90,Honored,235
+Leatherworking,Skycaller's Leather Boots,90,Honored,235
+Leatherworking,Skycaller's Mail Sabatons,90,Honored,235
+Leatherworking,Stalker's Mail Sabatons,90,Honored,235
+Leatherworking,Warden's Leather Boots,90,Honored,235
+Leatherworking,Mender's Leather Waistguard,90,Honored,250
+Leatherworking,Mender's Mail Belt,90,Honored,250
+Leatherworking,Prowler's Leather Waistguard,90,Honored,250
+Leatherworking,Skirmisher's Mail Belt,90,Honored,250
+Leatherworking,Skulker's Leather Waistguard,90,Honored,250
+Leatherworking,Skycaller's Leather Waistguard,90,Honored,250
+Leatherworking,Skycaller's Mail Belt,90,Honored,250
+Leatherworking,Stalker's Mail Belt,90,Honored,250
+Leatherworking,Warden's Leather Waistguard,90,Honored,250
+Blacksmithing,Acolyte's Chain Belt,30,,45
+Blacksmithing,Crusader's Chain Belt,30,,45
+Blacksmithing,Guard's Chain Belt,30,,45
+Blacksmithing,Protector's Chain Belt,30,,45
+Blacksmithing,Veteran's Chain Belt,30,,45
+Blacksmithing,Acolyte's Gloves,30,,80
+Blacksmithing,Crusader's Gloves,30,,80
+Blacksmithing,Guard's Gloves,30,,80
+Blacksmithing,Protector's Gloves,30,,80
+Blacksmithing,Veteran's Gloves,30,,80
+Blacksmithing,Acolyte's Boots,30,,85
+Blacksmithing,Crusader's Boots,30,,85
+Blacksmithing,Guard's Boots,30,,85
+Blacksmithing,Protector's Boots,30,,85
+Blacksmithing,Veteran's Boots,30,,85
+Blacksmithing,Acolyte's Silvered Chain Helm,30,,95
+Blacksmithing,Crusader's Silvered Chain Helm,30,,95
+Blacksmithing,Guard's Silvered Chain Helm,30,,95
+Blacksmithing,Protector's Silvered Chain Helm,30,,95
+Blacksmithing,Veteran's Silvered Chain Helm,30,,95
+Blacksmithing,Acolyte's Silvered Chain Shirt,30,,110
+Blacksmithing,Crusader's Silvered Chain Shirt,30,,110
+Blacksmithing,Guard's Silvered Chain Shirt,30,,110
+Blacksmithing,Protector's Silvered Chain Shirt,30,,110
+Blacksmithing,Veteran's Silvered Chain Shirt,30,,110
+Blacksmithing,Acolyte's Silvered Chain Leggings,30,,125
+Blacksmithing,Crusader's Silvered Chain Leggings,30,,125
+Blacksmithing,Guard's Silvered Chain Leggings,30,,125
+Blacksmithing,Protector's Silvered Chain Leggings,30,,125
+Blacksmithing,Veteran's Silvered Chain Leggings,30,,125
+Blacksmithing,Cracked Blacksmith Hammer,30,,110
+Blacksmithing,Justicar's Gauntlet,60,Friendly,175
+Blacksmithing,Officer's Gauntlet,60,Friendly,175
+Blacksmithing,Prefect's Gauntlet,60,Friendly,175
+Blacksmithing,Sentinel's Gauntlet,60,Friendly,175
+Blacksmithing,Warder's Gauntlet,60,Friendly,175
+Blacksmithing,Mithril Blacksmith Hammer,60,Friendly,195
+Blacksmithing,Justicar's Pauldrons,60,Friendly,210
+Blacksmithing,Officer's Pauldrons,60,Friendly,210
+Blacksmithing,Prefect's Pauldrons,60,Friendly,210
+Blacksmithing,Sentinel's Pauldrons,60,Friendly,210
+Blacksmithing,Warder's Pauldrons,60,Friendly,210
+Blacksmithing,Justicar's Wristguards,90,Honored,225
+Blacksmithing,Officer's Wristguards,90,Honored,225
+Blacksmithing,Prefect's Wristguards,90,Honored,225
+Blacksmithing,Sentinel's Wristguards,90,Honored,225
+Blacksmithing,Warder's Wristguards,90,Honored,225
+Blacksmithing,Justicar's Sabatons,90,Honored,240
+Blacksmithing,Officer's Sabatons,90,Honored,240
+Blacksmithing,Prefect's Sabatons,90,Honored,240
+Blacksmithing,Sentinel's Sabatons,90,Honored,240
+Blacksmithing,Warder's Sabatons,90,Honored,240
+Blacksmithing,Justicar's Waistguard,90,Honored,250
+Blacksmithing,Officer's Waistguard,90,Honored,250
+Blacksmithing,Prefect's Waistguard,90,Honored,250
+Blacksmithing,Sentinel's Waistguard,90,Honored,250
+Blacksmithing,Thorium Cestus,90,Honored,250
+Blacksmithing,Thorium Greatmace,90,Honored,250
+Blacksmithing,Warder's Waistguard,90,Honored,250
+Blacksmithing,Arcanite Blacksmith Hammer,90,Honored,270
+Blacksmithing,Enriched Thorium Breastplate,120,Honored,300
+Blacksmithing,Enriched Thorium Helm,120,Honored,300
+Blacksmithing,Enriched Thorium Leggings,120,Honored,300
+Blacksmithing,Legionite Glaive,120,Honored,300
+Engineering,SAF-T Dynamite,45,,25
+Engineering,SAF-T Tabs,45,,25
+Engineering,SAF-T Copper Bomb,45,,55
+Engineering,Satchel of Copper Bombs,45,,85
+Engineering,EZ-Thro Wrap,45,,100
+Engineering,EZ-Thro Copper Bomb XL,45,,130
+Engineering,No Slip SAF-T Padding,45,,145
+Engineering,Satchel of Bronze Bombs,180,Friendly,165
+Engineering,Clanking Cord,180,Friendly,175
+Engineering,Gizmo Girdle,180,Friendly,175
+Engineering,SAF-T Bell,180,Friendly,175
+Engineering,Whimsical Waistwrap,180,Friendly,175
+Engineering,EZ-Thro Fireproof Fuse,180,Friendly,190
+Engineering,Bent Goggles,180,Friendly,200
+Engineering,Dented Goggles,180,Friendly,200
+Engineering,Floppy Goggles,180,Friendly,200
+Engineering,Stuckbutton Goggles,180,Friendly,200
+Engineering,Compact Critter Carrier,270,Honored,225
+Engineering,Emergency Field Cloak,270,Honored,225
+Engineering,Satchel of Iron Bombs,270,Honored,230
+Engineering,Gnomish Army Knife,270,Honored,250
+Engineering,SAF-T Disposable Parachute,270,Honored,250
+Engineering,Loot-A-Rang,270,Honored,275
+Engineering,Satchel of Dark Iron Bombs,270,Honored,285
+Engineering,Gnomish Poultryizer,360,Honored,300
+Engineering,Stealthman 52,360,Honored,300
+Engineering,Ultralight Goblin Glider,360,Honored,300
+Engineering,Ultrasafe Rechargeable Battery,360,Honored,300

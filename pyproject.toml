@@ -1,0 +1,19 @@
+[project]
+name = "wowaltcrafter-tools"
+version = "0.1.0"
+description = "Offline data builder for the WowAltCrafter WoW addon"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# Broad set: pyflakes/pycodestyle, bugbear, bandit (security), pyupgrade, simplify, imports,
+# naming, comprehensions, returns, pathlib, pylint subset, ruff-specific.
+select = ["F", "E", "W", "B", "S", "UP", "SIM", "I", "N", "C4", "RET", "PTH", "PL", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+# unittest-style asserts are the point of tests; magic values are fixture data.
+"tools/tests/*" = ["S101", "PLR2004"]
