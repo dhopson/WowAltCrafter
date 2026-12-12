@@ -89,3 +89,10 @@ python3 tools/build_merchant_favor.py    # writes WowAltCrafter/MerchantFavorDat
 
 The first run downloads the client tables from wago.tools and fetches each pattern's source
 from Wowhead about every 2 seconds (roughly 35 minutes); later runs reuse `tools/.cache/`.
+
+## License
+
+The code is under the [MIT License](LICENSE). That doesn't cover World of Warcraft game data and
+artwork (including the recipe data and the screenshot), which belong to Blizzard Entertainment, or
+pattern source details from Wowhead. This is an unofficial fan project, not affiliated with or
+endorsed by Blizzard Entertainment.
