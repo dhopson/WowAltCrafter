@@ -7,6 +7,8 @@ list on a crafting character: Bind-on-Equip items it can make that would be upgr
 
 Deliberately single-purpose: no alt dashboard, bag tracking or BiS planner — just the list.
 
+![The "craft gear for" panel beside the Tailoring window, listing upgrades for three alts](docs/panel.png)
+
 Status: phases 3–4 — the "craft gear for" panel. Opening a gear profession's window
 (Blacksmithing, Leatherworking, Tailoring, Engineering; not Cooking, Mining...) docks the panel beside
 it, listing the best upgrade per alt and slot (Bind-on-Pickup items only for the crafter itself,
