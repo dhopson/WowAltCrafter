@@ -242,6 +242,23 @@ function Evaluator.SuggestionOrder(a, b)
     return a.recipeID < b.recipeID
 end
 
+--- The saved characters on `faction`'s side ("Alliance" or "Horde"): crafted gear can't be
+--- mailed or traded across factions, so the other side's alts are no use to a crafter. A
+--- character with no saved faction is kept, as is everyone when `faction` is unknown, rather
+--- than hiding alts on a guess.
+function Evaluator.SameFaction(characters, faction)
+    if not faction then
+        return characters
+    end
+    local out = {}
+    for key, character in pairs(characters) do
+        if character.faction == nil or character.faction == faction then
+            out[key] = character
+        end
+    end
+    return out
+end
+
 --- Every upgrade a crafter's scanned recipes can make, for every saved character, sorted by
 --- character then gain. args: { recipes (a scan's recipes table), characters (db.characters),
 --- crafterKey, describe, overrides (db.weights), lookahead }. The second result is true when some

@@ -436,7 +436,7 @@ local function scansToShow(crafterKey)
     return scans, table.concat(names, ", ")
 end
 
-local function emptyText(crafterKey, professions, pending)
+local function emptyText(characters, crafterKey, professions, pending)
     if pending then
         return "Loading item data..."
     end
@@ -444,13 +444,13 @@ local function emptyText(crafterKey, professions, pending)
         return "No professions scanned yet: open each profession window once on this character."
     end
     local others = 0
-    for key in pairs(ns.db.characters) do
+    for key in pairs(characters) do
         if key ~= crafterKey then
             others = others + 1
         end
     end
     if others == 0 then
-        return "No other characters saved yet: log in on each alt once so its gear is known."
+        return "No other characters on this side saved yet: log in on each alt once so its gear is known."
     end
     return ("Nothing from %s would be an upgrade for your characters right now."):format(professions)
 end
@@ -520,7 +520,7 @@ local function refresh()
     local scans, professions = scansToShow(crafterKey)
     title:SetText("Craft gear for" .. (professions ~= "" and (" - " .. professions) or ""))
     local common = {
-        characters = ns.db.characters,
+        characters = Evaluator.SameFaction(ns.db.characters, (UnitFactionGroup("player"))),
         crafterKey = crafterKey,
         describe = ns.Items.Describe,
         overrides = ns.db.weights,
@@ -542,7 +542,9 @@ local function refresh()
     end
     local list = entries(craftable, learnable, notes, shopping)
     layout(list)
-    empty:SetText(#craftable == 0 and #learnable == 0 and emptyText(crafterKey, professions, pending) or "")
+    empty:SetText(
+        #craftable == 0 and #learnable == 0 and emptyText(common.characters, crafterKey, professions, pending) or ""
+    )
     empty:SetPoint("TOPLEFT", 4, -8 - content:GetHeight())
     status:SetText(pending and #list > 0 and "Loading item data - more may appear." or "")
 end

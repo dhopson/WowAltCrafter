@@ -209,6 +209,23 @@ t.test("classes that never learn mail never get it", function()
     assert(Evaluator.Compare(mail, priest, describe, optsFor(priest)) == nil)
 end)
 
+t.test("SameFaction keeps only alts on the crafter's side", function()
+    local characters = {
+        Ally = { faction = "Alliance" },
+        Hordie = { faction = "Horde" },
+        Unknown = {},
+    }
+    local alliance = Evaluator.SameFaction(characters, "Alliance")
+    assert(alliance.Ally and alliance.Unknown and not alliance.Hordie)
+    local horde = Evaluator.SameFaction(characters, "Horde")
+    assert(horde.Hordie and horde.Unknown and not horde.Ally)
+end)
+
+t.test("SameFaction keeps everyone when the crafter's faction is unknown", function()
+    local characters = { Ally = { faction = "Alliance" }, Hordie = { faction = "Horde" } }
+    assert(Evaluator.SameFaction(characters, nil) == characters)
+end)
+
 -- The suggestion list for Carol (leatherworker) with Alice as the alt.
 local function suggestions(characters, recipes)
     return Evaluator.Suggestions({

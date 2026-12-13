@@ -3,7 +3,8 @@
 A personal WoW: Forever addon. Every character you log in saves a snapshot of its level, gear,
 professions and armor/weapon proficiencies; opening a profession window saves its recipes, and
 opening a profession trainer saves what it teaches. The goal is a **"craft gear for"**
-list on a crafting character: Bind-on-Equip items it can make that would be upgrades for an alt.
+list on a crafting character: Bind-on-Equip items it can make that would be upgrades for an alt
+of the same faction (gear can't be mailed across factions).
 
 Deliberately single-purpose: no alt dashboard, bag tracking or BiS planner — just the list.
 
